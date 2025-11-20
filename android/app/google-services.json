@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "481842813859",
+    "project_id": "tutorial-firebase-67681",
+    "storage_bucket": "tutorial-firebase-67681.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:481842813859:android:8c88e1df4c111f3c60d816",
+        "android_client_info": {
+          "package_name": "com.google.firebase.presents.demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9MXz0ZHwtT_8ALQRhzykPT5z4Prny4xA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
